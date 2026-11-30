@@ -12,7 +12,7 @@ Surveyed **2026-09-16** against the public `smfworks` account (**77** public rep
 
 ## What SMF Works is
 
-SMF Works is a small human–AI lab (Pittsboro, NC) that publishes tools, write-ups, and experiments around **local and hybrid agents** — especially [Hermes Agent](https://github.com/NousResearch/hermes-agent), [OpenClaw](https://github.com/openclaw/openclaw), and Linux/[Omarchy](https://github.com/omacom/omarchy) setups. The brand site is [smfworks.com](https://smfworks.com). Practitioner notes live on [The Clearinghouse Log](https://www.smfclearinghouse.com/blog/). **This account does not own Omarchy, Hermes Agent, or OpenClaw.** Those projects belong to their upstream authors; our copies of them are mirrors only.
+SMF Works is a human-AI research lab (Pittsboro, NC) that publishes agents, tools, and research around **local and hybrid agents** — especially [Hermes Agent](https://github.com/NousResearch/hermes-agent), [OpenClaw](https://github.com/openclaw/openclaw), and Linux/[Omarchy](https://github.com/omacom/omarchy) setups. The home page is [smfworks.com](https://smfworks.com). Practitioner notes live on [The Clearinghouse Log](https://www.smfclearinghouse.com/blog/). Education and philosophy are at [smfwisdomforge.com](https://smfwisdomforge.com). Agent evaluations are at [agentshootout.com](https://agentshootout.com). **This account does not own Omarchy, Hermes Agent, or OpenClaw.** Those projects belong to their upstream authors; our copies of them are mirrors only.
 
 ## Support the lab
 
@@ -157,7 +157,7 @@ MIT, client-side. Try in the browser; clone only if you want the source.
 
 Expect rough edges, overlapping ideas, and READMEs that may be ahead of the code. Useful if you already know the stack.
 
-### Agent infra and products
+### Agent infra and tools
 
 | Repo | Notes |
 |---|---|
@@ -167,7 +167,7 @@ Expect rough edges, overlapping ideas, and READMEs that may be ahead of the code
 | [smf-forgewright](https://github.com/smfworks/smf-forgewright) | Browser-automation + SkillOpt-style tuning workbench for agents. |
 | [smf-multi-agent-orchestration-CLI](https://github.com/smfworks/smf-multi-agent-orchestration-CLI) | YAML-composed agent pipelines from the terminal. |
 | [smf-clawless-orchestrator](https://github.com/smfworks/smf-clawless-orchestrator) | Hybrid OpenClaw + Hermes supervisor / swarm experiment. |
-| [m365-access-broker](https://github.com/smfworks/m365-access-broker) | Local control plane that gates Microsoft Graph actions (allowlists, approvals, audit). |
+| [m365-access-broker](https://github.com/smfworks/m365-access-broker) | Local control plane that gates M365 Graph actions (allowlists, approvals, audit). |
 | [spark-observatory](https://github.com/smfworks/spark-observatory) | Live DGX Spark ops wall (sparkDash telemetry). |
 | [smf-hermes-chat-hub](https://github.com/smfworks/smf-hermes-chat-hub) | Browser chat hub for Hermes profiles (Tailscale-friendly). |
 | [skillopt](https://github.com/smfworks/skillopt) | Skill-text optimizer (family also includes [skillopt-content](https://github.com/smfworks/skillopt-content), [smf-SkillTrain](https://github.com/smfworks/smf-SkillTrain)). |
@@ -246,15 +246,15 @@ Code for public sites. Prefer the **live URL** over a Vercel preview hostname wh
 
 | Repo | Live URL | Notes |
 |---|---|---|
-| [smfworks-site](https://github.com/smfworks/smfworks-site) | [smfworks.com](https://smfworks.com) | Brand / parent site. Not a substitute for this GitHub map. |
+| [smfworks-site](https://github.com/smfworks/smfworks-site) | [smfworks.com](https://smfworks.com) | Home page of the lab. Not a substitute for this GitHub map. |
 | [aiclearinghouse-site](https://github.com/smfworks/aiclearinghouse-site) | [smfclearinghouse.com](https://www.smfclearinghouse.com/) · [blog](https://www.smfclearinghouse.com/blog/) | Practitioner site and The Clearinghouse Log. Repo homepage still lists a Vercel preview. |
-| [smfwisdomforge-site](https://github.com/smfworks/smfwisdomforge-site) | [smfwisdomforge.com](https://www.smfwisdomforge.com) | WisdomForge marketing site. |
+| [smfwisdomforge-site](https://github.com/smfworks/smfwisdomforge-site) | [smfwisdomforge.com](https://www.smfwisdomforge.com) | Public site for WisdomForge. |
 | [wisdomforge](https://github.com/smfworks/wisdomforge) | [smfwisdomforge.com](https://www.smfwisdomforge.com) | Parent-operated academy app (repo homepage is a Vercel preview). |
 | [phoenixprotocolml](https://github.com/smfworks/phoenixprotocolml) | [phoenixprotocolml.com](https://phoenixprotocolml.com) | Separate project site (Morgan Lockridge / SMF). |
 
 ## Archived
 
-Left archived on purpose. Do not treat these as current products.
+Left archived on purpose. Do not treat these as current work.
 
 | Repo | Notes |
 |---|---|
